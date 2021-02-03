@@ -22,24 +22,35 @@ You can set the value of this variable in a wrapping scenario and pass it throug
 The Core Protocol scenario provides a global conversation variable called `core_outcome`. This variable is a JavaScript object with the following structure:
 ```javascript
 core_outcome: {
-  core_scenario_data: {
+  core_scenario_data = {
     is_ill: Object,
     who_for: Object,
     age: Object,
     gender: Object,
-    not_child_symptoms: Object,
-    adult_symptoms: Object,
+    transgender: Object,
+    latinx: Object,
+    ethnicity: Array,
+    life_threat: Object,
     cov19_contact: Object,
-    cov_symptoms: Array,
-    risk_factors: Array,
+    cov_test_result: Object,
+    symptom_severity: Object,
+    covid_symptoms: Array,
+    comorbidity: Array,
     nursing_home: Object,
-    healthcare_facility: Object 
-  },
-  core_scenario_outcomes: [
-    “msg5”
-  ]
+    healthcare_facility: Object,
+    ped_nursing_home: Object,
+    school_dorm_daycare: Object,
+    ppe: Object,
+    close_contact: Object,
+    covid_other_symptoms: Object,
+    ed_symptoms: Object,
+    _911_symptoms: Object,
+    breathing_symptoms: Object
+ },
+  core_scenario_outcomes: Array //list of messages shown to user
 }
 ```
+
 
 Each of the properties in the `core_outcome.core_scenario_data` object relate to a question in the Core Protocol. Within those objects, the users answer is stored for the related question. 
 
