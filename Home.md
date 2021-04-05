@@ -63,3 +63,7 @@ After you create the ‘Begin’ scenario node, you will be able to connect new 
 ```javascript
 scenario.messages[conversation.core_outcome.core_scenario_outcomes[0]]
 ```
+
+### Reporting indexes for multi-select items like covid-symptoms and comorbidities within the bot-code
+
+In the core scenarios, reporting indexes are assigned to symptoms and comorbidities and other things that may show up as a list. Because guidance shifts as time goes on, the order of these list items may change, and some might be removed.  The reporting indexes are never removed, and are independent of ordering from version to version.  Please note that the ordering set up in the "list builder" step of bot code is not the reporting index, and that the list items chosen are assigned their reporting index in the outcome section of any given bot.
